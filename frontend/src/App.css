@@ -1,0 +1,62 @@
+.home-container {
+  text-align: center;
+  padding: 50px;
+}
+
+.home-heading {
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.home-description {
+  margin-bottom: 20px;
+  font-size: 1.1em;
+}
+
+.browse-button {
+  font-size: 1.2em;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.browse-button:hover {
+  background-color: #0056b3;
+}
+
+.custom-footer {
+  background-color: #f8f9fa;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 3rem;
+  border-top: 1px solid #dee2e6;
+  font-size: 0.95rem;
+  color: #6c757d;
+}
+
+/* navbar.css */
+.custom-navbar {
+  height: 80px;       
+  min-height: 80px;
+  display: flex;
+  align-items: center;      
+}
+.custom-navbar .navbar-brand {
+  font-size: 1.75rem; /* Increase brand font size */
+  font-weight: 600;
+}
+.custom-navbar .nav-link {
+  line-height: 80px;        
+  padding-top: 0;
+  padding-bottom: 0;
+  font-size: 1.3rem;
+}
+.custom-navbar .brand-left {
+  font-size: 1.75rem;
+  font-weight: bold;
+}
+
+
